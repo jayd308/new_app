@@ -9,6 +9,8 @@ const Hero = () => {
     "React Enthusiast",
     "Node.js Developer",
     "Problem Solver",
+    "MERN-Stack Developer",
+    "Mobile Application Developer"
   ]);
 
   return (

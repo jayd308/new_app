@@ -25,7 +25,7 @@ const timeline = [
   },
   {
     icon: GraduationCap,
-    title: "Secondary School — Science Track",
+    title: "Secondary School",
     subtitle: "High School Diploma",
     date: "2018 — 2022",
     description: "Graduated with strong performance in mathematics and computer studies. First introduction to programming and algorithmic thinking.",

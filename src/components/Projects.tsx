@@ -14,7 +14,7 @@ const projects = [
     title: "Task Management App",
     description:
       "A collaborative task management application featuring real-time updates, drag-and-drop, user roles, and project boards. RESTful API with JWT authentication.",
-    tags: ["React", "Express", "PostgreSQL", "JWT"],
+    tags: ["React", "Express", "Python", "JWT"],
     github: "https://github.com",
     demo: "#",
   },

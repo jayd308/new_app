@@ -10,7 +10,7 @@ const Footer = () => (
   <footer className="border-t border-border py-8">
     <div className="container mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
       <p className="text-sm text-muted-foreground flex items-center gap-1">
-        © {new Date().getFullYear()} NSHIMIYIMANA Jean Damour. Made with <Heart size={14} className="text-primary" />
+        © {new Date().getFullYear()} NSHIMIYIMANA Jean Damour. 
       </p>
       <div className="flex items-center gap-4">
         {socials.map((s) => (
